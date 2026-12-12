@@ -1,0 +1,20 @@
+2026-12-11 06:00:01 systemd: Started Session 1 of user.
+2026-12-11 06:00:04 kernel: eth0 link is up, 1000 Mbps
+2026-12-11 06:00:09 ERROR disk: /dev/sda1 at 92% used
+2026-12-11 06:00:12 sshd: Accepted publickey for etudiant
+2026-12-11 06:00:18 app: cache warmup started
+2026-12-11 06:00:23 app: cache warmup done in 4.8s
+2026-12-11 06:00:31 ERROR net: connection timeout to 192.168.102.2
+2026-12-11 06:00:35 systemd: apt-daily.service finished
+2026-12-11 06:00:41 app: request GET /health 200
+2026-12-11 06:00:47 app: request POST /login 401
+2026-12-11 06:00:52 ERROR auth: 3 failed attempts for root
+2026-12-11 06:00:58 kernel: usb 1-2: new device found
+2026-12-11 06:01:03 app: request GET / 200
+2026-12-11 06:01:09 systemd: dbus.service restarted
+2026-12-11 06:01:14 app: request GET /favicon.ico 404
+2026-12-11 06:01:20 ERROR app: unhandled exception in worker 2
+2026-12-11 06:01:26 app: worker 2 restarted
+2026-12-11 06:01:31 sshd: Connection closed by 192.168.1.108
+2026-12-11 06:01:37 app: request GET /health 200
+2026-12-11 06:01:44 systemd: Reached target Multi-User System
