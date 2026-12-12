@@ -10,3 +10,7 @@ Mes exercices de la phase 0 : terminal, permissions, journaux, réseau, script.
 ## Usage
 
 Ouvrir un terminal dans ce dossier, puis `grep -c ERROR journal.txt` doit afficher `4`.
+
+## Redirections
+
+`>` écrase le fichier, `>>` ajoute à la fin.
